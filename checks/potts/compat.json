@@ -1,0 +1,92 @@
+{
+  "ColumnCost": [
+    [
+      70,
+      "  refine (add_le_add_left hc _).trans_eq ?_",
+      "  refine (add_le_add_right hc _).trans_eq ?_"
+    ]
+  ],
+  "CoverMixing": [
+    [
+      119,
+      "  simpa [hi] using (Finset.single_le_sum (f := fun j => if j ∈ l then (0 : ℝ) else 1)",
+      "  simpa [hi] using! (Finset.single_le_sum (f := fun j => if j ∈ l then (0 : ℝ) else 1)"
+    ]
+  ],
+  "EntropyBridge": [
+    [
+      112,
+      "    convert h₁.fun_add h₂ using 1",
+      "    convert! h₁.fun_add h₂ using 1"
+    ],
+    [
+      130,
+      "    convert h using 1",
+      "    convert! h using 1"
+    ]
+  ],
+  "Groups": [
+    [
+      55,
+      "  simpa only [if_neg hd] using ht",
+      "  simpa only [if_neg hd] using! ht"
+    ]
+  ],
+  "LocalComparison": [
+    [
+      29,
+      "    convert ((dh.sub_const 1).sub (((dx.pow 2).sub_const 1).const_mul (1+s))).sub",
+      "    convert! ((dh.sub_const 1).sub (((dx.pow 2).sub_const 1).const_mul (1+s))).sub"
+    ],
+    [
+      36,
+      "    convert ((dh.const_mul (2+2*s)).sub (dx.const_mul (2*(1+s)))).sub",
+      "    convert! ((dh.const_mul (2+2*s)).sub (dx.const_mul (2*(1+s)))).sub"
+    ],
+    [
+      236,
+      "      exact add_le_add_right (mul_le_mul_of_nonneg_left",
+      "      exact add_le_add_left (mul_le_mul_of_nonneg_left"
+    ]
+  ],
+  "Rows": [
+    [
+      122,
+      "      dsimp only",
+      null
+    ]
+  ],
+  "SIClipping": [
+    [
+      22,
+      "    push_neg at hne",
+      "    push Not at hne"
+    ]
+  ],
+  "SIRatio": [
+    [
+      17,
+      "    (by intro b; dsimp only; split <;> norm_num) R hR",
+      "    (by intro b; split <;> norm_num) R hR"
+    ]
+  ],
+  "SmallTests": [
+    [
+      77,
+      "  push_neg at hz",
+      "  push Not at hz"
+    ]
+  ],
+  "SpectralInverse": [
+    [
+      1,
+      "import Mathlib.Analysis.Matrix",
+      "import Mathlib.Analysis.Matrix.Normed"
+    ],
+    [
+      81,
+      "    simpa only [pow_zero, pow_succ, hh.tsum_mul_right] using hh.tsum_eq_zero_add",
+      "    simpa only [pow_zero, pow_succ, hh.tsum_mul_right] using! hh.tsum_eq_zero_add"
+    ]
+  ]
+}

@@ -1,0 +1,96 @@
+15 December 2026. Dedicated pinned upstream checkout reused. Fresh local build.
+python3 checks/potts/verify.py --checkout <dedicated-checkout> --jobs 5
+
+Upstream 1d16bbff8e1a0b9b97e504be4b5ae4b12831b494
+Optimal/Field/Projected.lean SHA-256 a3691b6bad94b4d1fb224427c59f54b9793749bb6294e03e2621e63e0a460fe1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+[1/64] SpectralInverse
+[2/64] EntropyBridge
+[3/64] LocalComparison
+'Optimal.Field.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionCheck.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionCheck.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+[4/64] SIBase
+[5/64] PinAverage
+[6/64] Check
+[7/64] Partition
+[8/64] Mixing
+[9/64] Symbol
+[10/64] Reveal
+[11/64] SIReveal
+[12/64] SIChi
+[13/64] SIClipping
+[14/64] SIUpper
+[15/64] SITilt
+[16/64] CoverLaw
+[17/64] Global
+[18/64] Observation
+[19/64] Pinned
+[20/64] CoverMixing
+[21/64] SmallBlock
+'WeightedPotts.weighted_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+[22/64] Reduction
+[23/64] History
+[24/64] Rows
+[25/64] SIRatio
+[26/64] CoverWarm
+[27/64] SmallTests
+[28/64] CellCost
+[29/64] DropChain
+[30/64] Groups
+[31/64] Bridge
+[32/64] Amplification
+'WeightedPotts.pinned_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+[33/64] PairKL
+[34/64] ColumnCost
+[35/64] Pinning
+[36/64] SIChain
+[37/64] Criterion
+[38/64] AmpUnit
+[39/64] SICharge
+[40/64] Proposition
+[41/64] Independent
+'SpectralEntropy.spectral_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+[42/64] SIMoment
+[43/64] Master
+'SpectralEntropy.proposition_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+[44/64] SIEnd
+'SpectralEntropy.retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralEntropy.tensorisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+[45/64] SIApply
+[46/64] PottsSpace
+[47/64] PottsScores
+[48/64] PottsConditional
+[49/64] PottsProduct
+'WeightedPotts.Model.entropic_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedPotts.Model.entropy_retention' depends on axioms: [propext, Classical.choice, Quot.sound]
+[50/64] PottsEntropy
+[51/64] PottsInfluence
+[52/64] PottsPair
+'WeightedPotts.Model.corollary_five_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+[53/64] PottsInputs
+[54/64] TreeBase
+[55/64] TreeBlocks
+[56/64] TreeAverage
+[57/64] SweepStep
+[58/64] Sharp
+[59/64] SweepColumn
+[60/64] SweepTime
+[61/64] SweepGlobal
+[62/64] SweepPin
+'WeightedPotts.Model.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+[63/64] PottsRules
+'WeightedPotts.Model.corollary_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+[64/64] PottsTheorem
+Theorem WeightedPotts.Model.corollary_nine in PottsTheorem
+Closure: 35969 declarations, 26273 theorems, 1436 modules
+Axioms from terms: #[Classical.choice, Quot.sound, propext]
+PASS: replayed WeightedPotts.Model.corollary_nine and verified all 35969 declarations from an empty kernel
+Theorem WeightedPotts.Model.corollary_five_inputs in PottsInputs
+Closure: 35620 declarations, 25987 theorems, 1416 modules
+Axioms from terms: #[Classical.choice, Quot.sound, propext]
+PASS: replayed WeightedPotts.Model.corollary_five_inputs and verified all 35620 declarations from an empty kernel
+Theorem WeightedPotts.Model.tensorisation_of_tests in PottsEntropy
+Closure: 51896 declarations, 39246 theorems, 1860 modules
+Axioms from terms: #[Classical.choice, Quot.sound, propext]
+PASS: replayed WeightedPotts.Model.tensorisation_of_tests and verified all 51896 declarations from an empty kernel

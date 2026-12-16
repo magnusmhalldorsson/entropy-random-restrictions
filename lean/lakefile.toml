@@ -1,0 +1,12 @@
+name = "GeneralFramework"
+version = "0.3.0"
+defaultTargets = ["GeneralFramework"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+
+[[lean_lib]]
+name = "GeneralFramework"
+roots = ["EntropyBridge", "Connectivity", "LocalComparison", "Mixing", "Deletion", "Mutual", "GibbsEdge", "PairProjection", "Separation", "ChoiceLaw", "CoverLaw", "CoverMixing", "CoverWarm", "FiniteBound", "UnitProjection", "Terminal", "Abstain", "ChoiceDeletion", "Symbol", "Reveal", "PinAverage", "Global", "Pinned", "Rows", "Partition", "Bridge", "SmallBlock", "SmallTests", "Criterion", "Observation", "History", "DropChain", "SpectralInverse", "Groups", "CellCost", "ColumnCost", "Proposition", "Amplification", "AmpUnit", "Master", "Independent", "UniformColumns", "CliqueBounds", "PinnedClique", "PrefixTransfer", "PrefixOrder", "PrefixScalar", "CliqueCaps", "BernoulliClique", "PrefixEI", "LiveGraph", "LivePin", "LiveProof", "GrowingTerminal", "CliqueLaw", "CliqueTilt", "CliqueEstimates", "CliqueResponse", "CliqueMix", "CliqueSeparation", "LiveProjection", "FullSupport", "LiveAverage", "LiveRule", "LiveNonempty", "TerminalSize", "SharperClique", "LiveEntropy", "MutualComparison", "LiveEquiv", "LiveFunctional", "MutualPreferences", "GeneralFramework"]

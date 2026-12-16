@@ -1,0 +1,20 @@
+Upstream 1d16bbff8e1a0b9b97e504be4b5ae4b12831b494
+Optimal/Field/Projected.lean SHA-256 a3691b6bad94b4d1fb224427c59f54b9793749bb6294e03e2621e63e0a460fe1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Optimal.Field.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionCheck.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionCheck.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedPotts.weighted_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedPotts.pinned_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Theorem Optimal.Field.projected in Optimal.Field.Projected
+Closure: 26388 declarations, 18560 theorems, 1081 modules
+Axioms from terms: #[Classical.choice, Quot.sound, propext]
+PASS: replayed Optimal.Field.projected and verified all 26388 declarations from an empty kernel
+Theorem WeightedPotts.weighted_variance in Reduction
+Closure: 26462 declarations, 18608 theorems, 1084 modules
+Axioms from terms: #[Classical.choice, Quot.sound, propext]
+PASS: replayed WeightedPotts.weighted_variance and verified all 26462 declarations from an empty kernel
+Theorem WeightedPotts.pinned_variance in Pinning
+Closure: 26490 declarations, 18629 theorems, 1086 modules
+Axioms from terms: #[Classical.choice, Quot.sound, propext]
+PASS: replayed WeightedPotts.pinned_variance and verified all 26490 declarations from an empty kernel
