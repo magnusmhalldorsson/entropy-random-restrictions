@@ -8,8 +8,11 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 MAIN = HERE.parents[1] / "lean"
 MODULES = ["RewardScale", "RewardInfluence", "RewardRows", "RewardTests",
-           "RewardBound", "RewardRange"]
-TARGETS = ["upper", "tensorisation", "mixing"]
+           "RewardBound", "RewardRange", "RewardOrders", "RewardEvent",
+           "RewardLower", "RewardAsymptotics", "RewardSharp", "RewardThreshold",
+           "RewardFinite", "RewardComplete"]
+TARGETS = ["upper", "tensorisation", "mixing", "two_orders", "lower",
+           "sharp", "power_limit", "threshold", "attained", "bounded_iff"]
 
 
 def verify():
@@ -17,7 +20,7 @@ def verify():
         return subprocess.run(args, cwd=MAIN, env=env, check=True, text=True,
                               stdout=subprocess.PIPE if capture else None).stdout
 
-    run("lake", "build", "PinnedClique", "CliqueSeparation")
+    run("lake", "build", "PinnedClique", "CliqueSeparation", "FullSupport")
     prefix = Path(run("lean", "--print-prefix", capture=True).strip())
     checker = runpy.run_path(str(MAIN / "verify.py"))["checker_source"]
     with tempfile.TemporaryDirectory() as temp:

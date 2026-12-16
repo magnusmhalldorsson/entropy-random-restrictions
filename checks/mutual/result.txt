@@ -1,7 +1,21 @@
 'Clique.Range.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Clique.Range.tensorisation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Clique.Range.mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checked 26842 dependencies
+'Clique.Range.two_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clique.Range.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clique.Range.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clique.Range.power_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clique.Range.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clique.Range.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clique.Range.bounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 27017 dependencies
 Replayed Clique.Range.upper
 Replayed Clique.Range.tensorisation
 Replayed Clique.Range.mixing
+Replayed Clique.Range.two_orders
+Replayed Clique.Range.lower
+Replayed Clique.Range.sharp
+Replayed Clique.Range.power_limit
+Replayed Clique.Range.threshold
+Replayed Clique.Range.attained
+Replayed Clique.Range.bounded_iff

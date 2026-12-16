@@ -34,7 +34,7 @@ With the additional probability amplification and growth hypotheses of that crit
 
 **Colourings.** Set the penalty on each edge to one to obtain weighted proper list colourings. Give every vertex the same palette and every colour weight one to obtain ordinary uniform colourings. In both cases take $S=\max\{2,\delta\Delta\}$ and $\eta=1/2$ under the surplus conditions in the paper. These are specialisations of the weighted Potts theorem. The [block refresh proof](checks/potts/BlockRefresh.md) establishes tensorisation and mixing directly for that model. The more general corollary on bounded direct influence remains outside the formalisation.
 
-**Mutual preferences.** The [complete-graph proof](checks/mutual/README.md) covers the full polynomial reward range for uniform priors. The separate [deletion example](lean/MutualComparison.lean) takes $R=n^{1/3}$. For this example the average coefficient required by the specified vertex-deletion rule diverges for terminal size $m=o(n)$. The sharp asymptotic constant and the extension to unequal priors and rewards remain outside the formalisation.
+**Mutual preferences.** The [complete-graph proof](checks/mutual/README.md) covers the full polynomial reward range for uniform priors. The separate [deletion example](lean/MutualComparison.lean) takes $R=n^{1/3}$. For this example the average coefficient required by the specified vertex-deletion rule diverges for terminal size $m=o(n)$. The [sharp asymptotic constant](checks/mutual/RewardSharp.lean) and the [boundedness threshold](checks/mutual/RewardComplete.lean) are verified for both the original law and the worst pinning on the complete graph. The extensions to arbitrary graphs and unequal priors and rewards remain outside these checks.
 
 **Numbering.** Some Lean names and supplementary notes retain earlier draft numbers. Corollary 5 concerns bounded direct influence, Proposition 8 concerns marginal entropy and Corollary 9 concerns weighted list Potts models. The links above identify results by subject.
 
@@ -45,7 +45,7 @@ Install Git, Python 3 and [elan](https://github.com/leanprover/elan). Run these 
 | Check | Lean version | Guide | Replay record |
 | --- | --- | --- | --- |
 | General theorem and deletion example | 4.24.0 | [Main project](lean/VERIFICATION.md) | [557 declarations](lean/result.txt) |
-| Mutual preferences on the complete graph | 4.24.0 | [Reward range](checks/mutual/README.md) | [Three targets](checks/mutual/result.txt) |
+| Mutual preferences on the complete graph | 4.24.0 | [Reward range](checks/mutual/README.md) | [Ten targets](checks/mutual/result.txt) |
 | From spectral independence to marginal entropy | 4.24.0 | [Marginal entropy](checks/spectral-entropy/README.md) | [Eight targets](checks/spectral-entropy/result.txt) |
 | Shao–Shi projection and the reduction under pinning | 4.33.1 | [Projection](checks/projection/README.md) | [Three targets](checks/projection/result.txt) |
 | Weighted list Potts theorem | 4.33.1 | [Combined check](checks/potts/README.md) | [Three targets](checks/potts/result.txt) |
